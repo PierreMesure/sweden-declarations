@@ -1,0 +1,6 @@
+all:
+  hosts:
+    157.180.78.208:
+      ansible_user: ansible
+      ed25519_fingerprint: AAAAC3NzaC1lZDI1NTE5AAAAIEzXcmEFdQtg8N6lXzYecH3htgNxg2xGJHOJajOhIndK
+      ota_source_repository: https://github.com/PierreMesure/sweden-declarations.git

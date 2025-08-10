@@ -1,0 +1,52 @@
+{
+  "@opentermsarchive/engine": {
+    "recorder": {
+      "versions": {
+        "storage": {
+          "git": {
+            "snapshotIdentiferTemplate": "https://github.com/PierreMesure/sweden-snapshots/commit/%SNAPSHOT_ID",
+            "repository": "git@github.com:PierreMesure/sweden-versions.git",
+            "path": "./data/versions"
+          }
+        }
+      },
+      "snapshots": {
+        "storage": {
+          "git": {
+            "repository": "git@github.com:PierreMesure/sweden-snapshots.git",
+            "path": "./data/snapshots"
+          }
+        }
+      }
+    },
+    "fetcher": {
+      "language": "sv"
+    },
+    "notifier": {
+      "sendInBlue": {
+        "updatesListId": 0,
+        "updateTemplateId": 0
+      }
+    },
+    "reporter": {
+      "githubIssues": {
+        "repositories": {
+          "declarations": "PierreMesure/sweden-declarations",
+          "versions": "PierreMesure/sweden-versions",
+          "snapshots": "PierreMesure/sweden-snapshots"
+        }
+      }
+    },
+    "dataset": {
+      "title": "Sweden",
+      "versionsRepositoryURL": "https://github.com/PierreMesure/sweden-versions"
+    },
+    "logger": {
+      "timestampPrefix": false
+    },
+    "collection-api": {
+      "port": 3000,
+      "basePath": "/collection-api"
+    }
+  }
+}

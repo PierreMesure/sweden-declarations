@@ -1,0 +1,8 @@
+{
+  "Privacy Policy": {
+    "fetch": "https://moderaterna.se/integritetspolicy/",
+    "select": [
+      ".site-main__entry-content"
+    ]
+  }
+}
